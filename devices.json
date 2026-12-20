@@ -1,0 +1,12 @@
+{
+ "port": "/dev/ttyACM0",
+ "arm_id": "my_awesome_follower_arm",
+ "front": {
+  "path": "/dev/video0",
+  "fourcc": null
+ },
+ "wrist": {
+  "path": "/dev/video2",
+  "fourcc": "MJPG"
+ }
+}
